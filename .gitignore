@@ -1,0 +1,29 @@
+# Terraform
+infra/terraform/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local Azure Functions artifacts
+app/functions/.python_packages/
+app/functions.zip
+app/pydeps*.zip
+app/site_all.zip
+app/pydeps_root.zip
+
+# Local helper scripts and logs
+zip_functions.py
+zip_pydeps.py
+build_deps_zip.py
+walk.py
+**/*.log
+
+# Node / SPA (future)
+node_modules/
+dist/
+build/
+
